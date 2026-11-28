@@ -22,7 +22,7 @@ An end-to-end data analysis project exploring how annual members and casual ride
 - Data visualization and dashboard development
 - Findings and recommendations
 
-[View Project Repository](LINK-WILL-BE-ADDED)
+[View Project Repository](https://github.com/adrianaparrave/cyclistic-bike-share-analysis)
 
 ## 📁 Portfolio
 
