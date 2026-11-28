@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Adriana Parra 👋
 
-<!--
-**adrianaparrave/adrianaparrave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL • Excel • Tableau • Power BI
 
-Here are some ideas to get you started:
+I'm building my skills in data analytics through hands-on projects, exploring datasets, asking questions, and using data to uncover patterns and insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tools & Technologies
+
+- **SQL:** Data cleaning, querying, analysis
+- **Excel:** Data exploration and data preparation
+- **Tableau:** Data visualization and dashboards
+- **Power BI:** Data visualization and interactive reporting
+
+## 📊 Featured Project
+
+### Cyclistic Bike-Share Analysis
+
+An end-to-end data analysis project exploring how annual members and casual riders use a bike-sharing service differently.
+
+- Data cleaning and preparation
+- SQL-based analysis and validation
+- Data visualization and dashboard development
+- Findings and recommendations
+
+[View Project Repository](LINK-WILL-BE-ADDED)
+
+## 📁 Portfolio
+
+I'm continuously developing projects to strengthen my analytical, technical, and visualization skills.
+
+## 📫 Connect
+
+- GitHub: [@adrianaparrave](https://github.com/adrianaparrave)
